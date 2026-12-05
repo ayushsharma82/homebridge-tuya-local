@@ -4,7 +4,7 @@
   "description": "🏠 Control Tuya Accessories Locally with Homebridge",
   "main": "index.js",
   "scripts": {
-    "test": "node test/hap-compatibility.js"
+    "test": "node test/hap-compatibility.js && node test/service-lookup.js"
   },
   "bin": {
     "tuya-lan": "./bin/cli.js",
